@@ -11,4 +11,4 @@ permissions:
 jobs:
   release:
     name: 'Create release'
-    uses: eliashaeussler/gha/.github/workflows/github-release.yaml@60fd6dfcea89c51fae026888de74ece25f347c2c # 1.1.20
+    uses: eliashaeussler/gha/.github/workflows/github-release.yaml@05956a0464edfb8656f6a1b51571376160b52c4d # 1.1.35
